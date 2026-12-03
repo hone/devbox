@@ -3,7 +3,7 @@ color = true
 experimental = true
 
 [tools]
-jj = "0.47.1"
+jj = "0.48.0"
 node = "26.14.0"
 opencode = "2.4.4"
 rust = "1.100.1"
