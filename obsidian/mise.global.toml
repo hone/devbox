@@ -3,7 +3,7 @@ color = true
 experimental = true
 
 [tools]
-node = "26.14.0"
+node = "26.15.0"
 opencode = "2.5.0"
 rust = "1.100.1"
 "npm:defuddle" = { version = "0.19.13", depends = ["node"] }
