@@ -4,7 +4,7 @@ experimental = true
 
 [tools]
 jj = "0.48.0"
-node = "26.14.0"
+node = "26.15.0"
 opencode = "2.5.0"
 rust = "1.100.1"
 github-cli = "2.106.1"
